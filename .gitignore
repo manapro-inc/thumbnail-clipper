@@ -1,0 +1,21 @@
+# 動画素材と切り出した画像は公開しない
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.m4v
+*.mts
+thumbnails/
+
+__pycache__/
+*.pyc
+.venv/
+.env
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 配布用 zip（build_zip.py で作る）
+dist/

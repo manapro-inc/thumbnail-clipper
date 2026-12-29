@@ -1,0 +1,20 @@
+{
+  "name": "thumbnail-clipper",
+  "interface": {
+    "displayName": "Thumbnail Clipper"
+  },
+  "plugins": [
+    {
+      "name": "thumbnail-clipper",
+      "source": {
+        "source": "local",
+        "path": "./plugins/thumbnail-clipper"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Creativity"
+    }
+  ]
+}

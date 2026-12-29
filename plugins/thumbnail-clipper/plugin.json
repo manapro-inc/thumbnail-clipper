@@ -1,0 +1,37 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "thumbnail-clipper",
+  "version": "0.4.0",
+  "description": "動画の内容と使いたいイメージから、感情まで確認してサムネイル用の画像を3〜5枚切り出す。明るさやライティングの仕上げもできる",
+  "author": {
+    "name": "Thumbnail Clipper contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thumbnail",
+    "video",
+    "ffmpeg",
+    "youtube"
+  ],
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/setup/SKILL.md",
+      "interface": {
+        "displayName": "Thumbnail Clipper",
+        "shortDescription": "動画からサムネ用の画像を切り出す",
+        "longDescription": "動画の内容と使いたいイメージから、感情まで確認してサムネイル用の画像を3〜5枚切り出す。最初に「セットアップ」で必要なソフトを確認し、「切り抜きを実行」で動画のパス、内容、イメージを伝える。「仕上げ」で画像の明るさ、色、ライティングを整える。",
+        "developerName": "Thumbnail Clipper contributors",
+        "category": "Creativity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "defaultPrompt": [
+          "Thumbnail Clipper のセットアップをして",
+          "動画からサムネイル用の画像を切り抜いて",
+          "切り抜いた画像の明るさとライティングを整えて"
+        ]
+      }
+    }
+  }
+}

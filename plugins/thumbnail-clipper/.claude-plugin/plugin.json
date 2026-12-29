@@ -1,0 +1,16 @@
+{
+  "name": "thumbnail-clipper",
+  "version": "0.4.0",
+  "description": "動画の内容と使いたいイメージから、感情まで確認してサムネイル用の画像を3〜5枚切り出す。明るさやライティングの仕上げもできる",
+  "author": {
+    "name": "Thumbnail Clipper contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "thumbnail",
+    "video",
+    "ffmpeg",
+    "youtube"
+  ],
+  "displayName": "Thumbnail Clipper"
+}

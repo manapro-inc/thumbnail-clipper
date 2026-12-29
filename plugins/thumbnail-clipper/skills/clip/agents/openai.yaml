@@ -1,0 +1,4 @@
+interface:
+  display_name: "切り抜きを実行"
+  short_description: "動画の内容と使いたいイメージから、サムネイル用の画像を3〜5枚切り抜く"
+  default_prompt: "$clip で動画からサムネイル用の画像を切り抜いて"

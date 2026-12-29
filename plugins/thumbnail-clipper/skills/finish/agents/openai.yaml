@@ -1,0 +1,4 @@
+interface:
+  display_name: "仕上げ"
+  short_description: "サムネイル用の画像の明るさ、色、ライティングを整えて、人物を見やすくする"
+  default_prompt: "$finish で切り抜いた画像の明るさとライティングを整えて"

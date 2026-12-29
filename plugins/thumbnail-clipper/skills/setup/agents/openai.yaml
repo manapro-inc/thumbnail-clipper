@@ -1,0 +1,4 @@
+interface:
+  display_name: "セットアップ"
+  short_description: "切り抜きに必要な Python・Pillow・FFmpeg を確認し、足りなければ導入する"
+  default_prompt: "$setup で必要なソフトを確認して"

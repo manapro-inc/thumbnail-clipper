@@ -1,0 +1,14 @@
+{
+  "name": "thumbnail-clipper",
+  "description": "動画からサムネイル用の画像を切り出すプラグイン",
+  "owner": {
+    "name": "Thumbnail Clipper contributors"
+  },
+  "plugins": [
+    {
+      "name": "thumbnail-clipper",
+      "source": "./plugins/thumbnail-clipper",
+      "description": "動画の内容と使いたいイメージから、感情まで確認してサムネイル用の画像を3〜5枚切り出す。明るさやライティングの仕上げもできる"
+    }
+  ]
+}
